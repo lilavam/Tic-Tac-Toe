@@ -1,0 +1,379 @@
+#include <iostream>
+#include <Windows.h>
+using namespace std;
+int main() {
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+
+	char _1 = '1';
+	char _2 = '2';
+	char _3 = '3';
+	char _4 = '4';
+	char _5 = '5';
+	char _6 = '6';
+	char _7 = '7';
+	char _8 = '8';
+	char _9 = '9';
+	string bly = "\x1b[34m";
+	string red = "\x1b[31m";
+	string color = "\x1b[0m";
+	string color1 = "\x1b[0m";
+	string color2 = "\x1b[0m";
+	string color3 = "\x1b[0m";
+	string color4 = "\x1b[0m";
+	string color5 = "\x1b[0m";
+	string color6 = "\x1b[0m";
+	string color7 = "\x1b[0m";
+	string color8 = "\x1b[0m";
+	string color9 = "\x1b[0m";
+	int hod;
+	bool end = true;
+	int full_end = 0;
+
+	while (true) {
+
+		end = true;
+
+		while (end) {
+			full_end++;
+			cout << color << "Ходят нолики" << endl << endl;
+			cout << color1 << _1 << color2 << " " << _2 << color3 << " " << _3 << endl;
+			cout << color4 << _4 << color5 << " " << _5 << color6 << " " << _6 << endl;
+			cout << color7 << _7 << color8 << " " << _8 << color9 << " " << _9 << endl << endl;
+			cout << color << "Выберете поле куда вы хотите сходить: ";
+			cin >> hod;
+			system("cls");
+			switch (hod) {
+
+			case 1: {
+				if (_1 == '0' or _1 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 1
+				else {
+					_1 = '0';
+					color1 = "\x1b[34m";
+					end = false;
+				} // else 1
+				break;
+			} // case 1
+
+			case 2: {
+				if (_2 == '0' or _2 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 2
+				else {
+					_2 = '0';
+					color2 = "\x1b[34m";
+					end = false;
+				} // else 2
+				break;
+			} // case 2
+
+			case 3: {
+				if (_3 == '0' or _3 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 3
+				else {
+					_3 = '0';
+					color3 = "\x1b[34m";
+					end = false;
+				} // else 3
+				break;
+			} // case 3
+
+			case 4: {
+				if (_4 == '0' or _4 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 4
+				else {
+					_4 = '0';
+					color4 = "\x1b[34m";
+					end = false;
+				} // else 4
+				break;
+			} // case 4
+
+			case 5: {
+				if (_5 == '0' or _5 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 5
+				else {
+					_5 = '0';
+					color5 = "\x1b[34m";
+					end = false;
+				} // else 5
+				break;
+			} // case 5
+
+			case 6: {
+				if (_6 == '0' or _6 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 6
+				else {
+					_6 = '0';
+					color6 = "\x1b[34m";
+					end = false;
+				} // else 6
+				break;
+			} // case 6
+
+			case 7: {
+				if (_7 == '0' or _7 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 7
+				else {
+					_7 = '0';
+					color7 = "\x1b[34m";
+					end = false;
+				} // else 7
+				break;
+			} // case 7
+
+			case 8: {
+				if (_8 == '0' or _8 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 8
+				else {
+					_8 = '0';
+					color8 = "\x1b[34m";
+					end = false;
+				} // else 8
+				break;
+			} // case 8
+
+			case 9: {
+				if (_9 == '0' or _9 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+				} // if 9
+				else {
+					_9 = '0';
+					color9 = "\x1b[34m";
+					end = false;
+				} // else 9
+				break;
+			} // case 9
+
+			} // switch
+		} // while нолики
+
+		if (_1 == '0' and _5 == '0' and _9 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // наклонная слева
+
+		else if (_7 == '0' and _5 == '0' and _3 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // наклонная справа
+
+		else if (_7 == '0' and _4 == '0' and _1 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // вертикальная справа
+
+		else if (_2 == '0' and _5 == '0' and _8 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // вертикальная центр
+
+		else if (_3 == '0' and _6 == '0' and _9 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // вертикальная справа
+
+		else if (_1 == '0' and _2 == '0' and _3 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // горизонтальная верх
+
+		else if (_4 == '0' and _5 == '0' and _6 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // горизонтальная центр
+
+		else if (_7 == '0' and _8 == '0' and _9 == '0') {
+			cout << "Нолики выйграли!";
+			return 0;
+		} // горизонтальная низ
+
+		if (full_end == 9) {
+			system("cls");
+			cout << "Ничья!";
+			return 0;
+		} // ничья
+
+		end = true;
+
+		while (end) {
+			full_end++;
+			cout << color << "Ходят крестики" << endl << endl;
+			cout << color1 << _1 << color2 << " " << _2 << color3 << " " << _3 << endl;
+			cout << color4 << _4 << color5 << " " << _5 << color6 << " " << _6 << endl;
+			cout << color7 << _7 << color8 << " " << _8 << color9 << " " << _9 << endl << endl;
+			cout << color << "Выберете поле куда вы хотите сходить: ";
+			cin >> hod;
+			system("cls");
+			switch (hod) {
+
+			case 1: {
+				if (_1 == '0' or _1 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 1
+				else {
+					_1 = 'X';
+					color1 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 1
+			} // case 1
+
+			case 2: {
+				if (_2 == '0' or _2 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 2
+				else {
+					_2 = 'X';
+					color2 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 2
+			} // case 2
+
+			case 3: {
+				if (_3 == '0' or _3 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 3
+				else {
+					_3 = 'X';
+					color3 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 3
+			} // case 3
+
+			case 4: {
+				if (_4 == '0' or _4 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 4
+				else {
+					_4 = 'X';
+					color4 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 4
+			} // case 4
+
+			case 5: {
+				if (_5 == '0' or _5 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 5
+				else {
+					_5 = 'X';
+					color5 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 5
+			} // case 5
+
+			case 6: {
+				if (_6 == '0' or _6 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 6
+				else {
+					_6 = 'X';
+					color6 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 1
+			} // case 6
+
+			case 7: {
+				if (_7 == '0' or _7 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 7
+				else {
+					_7 = 'X';
+					color7 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 7
+			} // case 7
+
+			case 8: {
+				if (_8 == '0' or _8 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 8
+				else {
+					_8 = 'X';
+					color8 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 8
+			} // case 8
+
+			case 9: {
+				if (_9 == '0' or _9 == 'X') {
+					cout << "Выберите поле, которое не было выбрано ранее!" << endl;
+					break;
+				} // if 9
+				else {
+					_9 = 'X';
+					color9 = "\x1b[31m";
+					end = false;
+					break;
+				} // else 9
+			} // case 9
+
+			} // switch
+
+			if (_1 == 'X' and _5 == 'X' and _9 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // наклонная слева
+
+			else if (_7 == 'X' and _5 == 'X' and _3 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // наклонная справа
+
+			else if (_7 == 'X' and _4 == 'X' and _1 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // вертикальная справа
+
+			else if (_2 == 'X' and _5 == 'X' and _8 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // вертикальная центр
+
+			else if (_3 == 'X' and _6 == 'X' and _9 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // вертикальная справа
+
+			else if (_1 == 'X' and _2 == 'X' and _3 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // горизонтальная верх
+
+			else if (_4 == 'X' and _5 == 'X' and _6 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // горизонтальная центр
+
+			else if (_7 == 'X' and _8 == 'X' and _9 == 'X') {
+				cout << "Крестики выйграли!";
+				return 0;
+			} // горизонтальная низ
+		} // while крестики
+	} // while общий
+
+} // main
